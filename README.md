@@ -1,0 +1,1 @@
+# sql-ogrenme-yolculugum
